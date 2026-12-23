@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | Dapur Wadai Banua</title>
+  <meta name="description" content="Halaman depan: pengenalan usaha dan wadai unggulan.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- K7: tautan lewati ke konten utama -->
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <!-- K1: header dan navigasi (sama di semua halaman, ubah aria-current sesuai halaman) -->
+  <header class="header">
+    <div class="header__isi container">
+      <a class="merek" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="96" height="48">
+        <span>Dapur Wadai Banua</span>
+      </a>
+      <button class="menu-tombol" type="button" aria-expanded="false" aria-controls="menu-utama">Menu</button>
+      <nav class="nav" id="menu-utama" aria-label="Navigasi utama">
+        <ul class="nav__daftar">
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Isi halaman: milik A. Hapus catatan-tim setelah halaman dikerjakan ===== -->
+  <main id="konten" tabindex="-1">
+    <div class="container">
+      <h1>Beranda</h1>
+      <div class="catatan-tim">
+        <h2>Halaman milik anggota A</h2>
+        <p>Yang dikerjakan di halaman ini:</p>
+        <ul>
+        <li>W1: hero, tiga wadai unggulan (figure + figcaption), alur cara pesan, testimoni berlabel "ilustrasi".</li>
+        <li>W2: tombol menu ponsel. Kodenya sudah ada di assets/js/main.js; baca, pahami, lalu sesuaikan.</li>
+        <li>Fitur tambahan W3 sampai W8 bila waktu tersisa.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <!-- K1: footer. K6: tautan ke dashboard admin -->
+  <footer class="footer">
+    <div class="footer__isi container">
+      <section>
+        <h2>Dapur Wadai Banua</h2>
+        <p>Wadai khas Banjar yang dibuat dengan cara tradisional. Seluruh data di situs ini fiktif untuk tugas kuliah.</p>
+      </section>
+      <nav aria-label="Tautan footer">
+        <h2>Jelajahi</h2>
+        <ul class="footer__daftar">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2>Hubungi kami</h2>
+        <p>Jl. Contoh No. 1, Banjarmasin</p>
+        <p>halo@dapurwadai.example</p>
+        <p><a href="admin/index.html">Admin</a></p>
+      </section>
+    </div>
+    <div class="footer__bawah">
+      <div class="container">
+        <p>2026 Dapur Wadai Banua (organisasi fiktif). Tugas akhir Pemrograman Web 1.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,338 @@
+/* ==========================================================================
+   style.css - Dapur Wadai Banua (website statis)
+   Satu file CSS bersama untuk semua halaman (S7).
+   Pemilik: B (panduan gaya). Kerangka awal dari A.
+   Aturan: tanpa atribut style di HTML; warna dan font hanya lewat variabel :root.
+   Urutan: 1 Token | 2 Dasar | 3 Tata letak | 4 Kerangka K1 | 5 Komponen
+           | 6 Breakpoint | 7 Tempat K8 dan K9
+   ========================================================================== */
+
+/* ---------- 1. Token (peran tiap nilai ada di DESIGN.md) ---------- */
+:root {
+  /* Warna */
+  --warna-pandan: #2f6b3a;       /* tombol utama, tautan */
+  --warna-pandan-tua: #1f4a28;   /* hover, judul, latar footer */
+  --warna-gula: #8a4b24;         /* aksen teks: harga, label kecil */
+  --warna-telur: #f2b93b;        /* sorotan non-teks: garis menu aktif, lencana */
+  --warna-santan: #fff8ea;       /* latar halaman */
+  --warna-kertas: #ffffff;       /* kartu dan kolom isian */
+  --warna-teks: #2b211c;
+  --warna-teks-redup: #6b5b4e;
+  --warna-garis: #e3d6bc;
+  --warna-galat: #a3281f;        /* pesan galat formulir */
+
+  /* Font */
+  --font-judul: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-isi: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Ukuran teks */
+  --ukuran-kecil: 0.875rem;
+  --ukuran-dasar: 1rem;
+  --ukuran-besar: 1.125rem;
+  --ukuran-h3: 1.375rem;
+  --ukuran-h2: 1.75rem;
+  --ukuran-h1: clamp(2rem, 5vw, 3rem);
+
+  /* Jarak (kelipatan 4px) */
+  --jarak-1: 0.25rem;
+  --jarak-2: 0.5rem;
+  --jarak-3: 0.75rem;
+  --jarak-4: 1rem;
+  --jarak-5: 1.5rem;
+  --jarak-6: 2rem;
+  --jarak-7: 3rem;
+  --jarak-8: 4rem;
+
+  /* Bentuk dan kedalaman */
+  --radius-kecil: 6px;           /* tombol, kolom isian */
+  --radius-sedang: 12px;         /* kartu, gambar */
+  --bayangan: 0 1px 3px rgba(43, 33, 28, 0.18);
+  --lebar-isi: 70rem;
+}
+
+/* ---------- 2. Dasar ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 5rem; /* agar tautan #konten tidak tertutup header sticky */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--warna-santan);
+  color: var(--warna-teks);
+  font-family: var(--font-isi);
+  font-size: var(--ukuran-dasar);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-judul);
+  line-height: 1.2;
+  color: var(--warna-pandan-tua);
+  margin: 0 0 var(--jarak-4);
+}
+
+h1 { font-size: var(--ukuran-h1); }
+h2 { font-size: var(--ukuran-h2); }
+h3 { font-size: var(--ukuran-h3); }
+
+p { margin: 0 0 var(--jarak-4); max-width: 70ch; }
+
+a { color: var(--warna-pandan); }
+a:hover { color: var(--warna-pandan-tua); }
+
+img,
+video { max-width: 100%; height: auto; display: block; }
+
+figure { margin: 0; }
+
+button,
+input,
+select,
+textarea { font: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--warna-pandan-tua);
+  outline-offset: 3px;
+}
+
+/* ---------- 3. Tata letak ---------- */
+.container {
+  width: min(100% - 2rem, var(--lebar-isi));
+  margin-inline: auto;
+}
+
+main {
+  flex: 1;
+  padding-block: var(--jarak-6);
+}
+
+main:focus { outline: none; }
+
+/* ---------- 4. Kerangka bersama (K1, K6, K7) ---------- */
+
+/* K7: tautan lewati ke konten utama */
+.lewati {
+  position: absolute;
+  left: var(--jarak-4);
+  top: -4rem;
+  z-index: 100;
+  padding: var(--jarak-2) var(--jarak-4);
+  background: var(--warna-pandan-tua);
+  color: var(--warna-santan);
+  border-radius: var(--radius-kecil);
+}
+
+.lewati:focus { top: var(--jarak-2); color: var(--warna-santan); }
+
+/* K1: header sticky (S8) */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--warna-santan);
+  border-bottom: 1px solid var(--warna-garis);
+}
+
+/* Pita bergaris di bawah header dan di atas footer (terinspirasi kain sasirangan) */
+.header::after,
+.footer::before {
+  content: "";
+  display: block;
+  height: 6px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--warna-pandan) 0 10px,
+    var(--warna-telur) 10px 14px,
+    var(--warna-gula) 14px 18px,
+    var(--warna-santan) 18px 22px
+  );
+}
+
+.header__isi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--jarak-2) var(--jarak-4);
+  padding-block: var(--jarak-3);
+}
+
+.merek {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--jarak-3);
+  color: var(--warna-pandan-tua);
+  font-family: var(--font-judul);
+  font-size: var(--ukuran-besar);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.merek img { border-radius: var(--radius-kecil); }
+
+/* Tombol menu: hanya tampil di ponsel dan hanya bila JavaScript aktif */
+.menu-tombol {
+  display: none;
+  min-height: 44px;
+  padding: var(--jarak-2) var(--jarak-4);
+  background: transparent;
+  color: var(--warna-pandan-tua);
+  border: 2px solid var(--warna-pandan);
+  border-radius: var(--radius-kecil);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.js .menu-tombol { display: inline-flex; align-items: center; }
+
+.menu-tombol[aria-expanded="true"] {
+  background: var(--warna-pandan);
+  color: var(--warna-santan);
+}
+
+/* K1: navigasi. Ponsel: daftar vertikal yang bisa dibuka dan ditutup */
+.nav { flex-basis: 100%; }
+.js .nav { display: none; }
+.js .nav.nav--buka { display: block; }
+
+.nav__daftar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--jarak-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__daftar a {
+  display: block;
+  padding: var(--jarak-3) var(--jarak-2);
+  color: var(--warna-teks);
+  font-weight: 600;
+  text-decoration: none;
+  border-left: 4px solid transparent;
+}
+
+.nav__daftar a:hover { background: var(--warna-garis); }
+
+/* S2: halaman aktif ditandai lewat aria-current, gayanya mengikuti atribut itu */
+.nav__daftar a[aria-current="page"] {
+  font-weight: 700;
+  color: var(--warna-pandan-tua);
+  border-left-color: var(--warna-telur);
+}
+
+/* K1: footer */
+.footer {
+  background: var(--warna-pandan-tua);
+  color: var(--warna-santan);
+}
+
+.footer__isi {
+  display: grid;
+  gap: var(--jarak-5);
+  padding-block: var(--jarak-6);
+}
+
+.footer h2 {
+  color: var(--warna-santan);
+  font-size: var(--ukuran-h3);
+}
+
+.footer p { margin-bottom: var(--jarak-2); }
+.footer a { color: var(--warna-santan); }
+.footer a:hover { color: var(--warna-telur); }
+
+.footer__daftar {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__daftar li { margin-bottom: var(--jarak-2); }
+
+.footer__bawah {
+  padding-block: var(--jarak-4);
+  border-top: 1px solid rgba(255, 248, 234, 0.25);
+  font-size: var(--ukuran-kecil);
+}
+
+.footer__bawah p { max-width: none; margin: 0; }
+
+/* ---------- 5. Komponen dasar ---------- */
+.tombol {
+  display: inline-block;
+  min-height: 44px;
+  padding: var(--jarak-3) var(--jarak-5);
+  border: 2px solid var(--warna-pandan);
+  border-radius: var(--radius-kecil);
+  background: var(--warna-pandan);
+  color: var(--warna-santan);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  background: var(--warna-pandan-tua);
+  border-color: var(--warna-pandan-tua);
+  color: var(--warna-santan);
+}
+
+.tombol--garis {
+  background: transparent;
+  color: var(--warna-pandan-tua);
+}
+
+/* Catatan sementara untuk anggota tim. Hapus bersama isi placeholder. */
+.catatan-tim {
+  max-width: 44rem;
+  padding: var(--jarak-4) var(--jarak-5);
+  border: 2px dashed var(--warna-gula);
+  border-radius: var(--radius-sedang);
+  background: var(--warna-kertas);
+}
+
+.catatan-tim h2 { font-size: var(--ukuran-h3); }
+.catatan-tim ul { margin: 0; padding-left: var(--jarak-5); }
+
+/* ---------- 6. Breakpoint (S9): 768px dan 1120px ---------- */
+@media (min-width: 48em) {
+  .menu-tombol,
+  .js .menu-tombol { display: none; }
+
+  .nav,
+  .js .nav { display: block; flex-basis: auto; }
+
+  .nav__daftar { flex-direction: row; gap: var(--jarak-2); }
+
+  .nav__daftar a {
+    padding: var(--jarak-2) var(--jarak-3);
+    border-left: 0;
+    border-bottom: 4px solid transparent;
+  }
+
+  .nav__daftar a[aria-current="page"] { border-bottom-color: var(--warna-telur); }
+
+  .footer__isi { grid-template-columns: 2fr 1fr 1fr; }
+}
+
+@media (min-width: 70em) {
+  main { padding-block: var(--jarak-8); }
+  .header__isi { padding-block: var(--jarak-4); }
+}
+
+/* ---------- 7. Tempat fitur lanjutan (B) ---------- */
+/* K8: tombol perbesar ukuran huruf */
+/* K9: gaya cetak (@media print) */
