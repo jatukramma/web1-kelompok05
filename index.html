@@ -35,20 +35,88 @@
     </div>
   </header>
 
-  <!-- ===== Isi halaman: milik A. Hapus catatan-tim setelah halaman dikerjakan ===== -->
+  <!-- ===== Isi halaman Beranda (A) ===== -->
   <main id="konten" tabindex="-1">
-    <div class="container">
-      <h1>Beranda</h1>
-      <div class="catatan-tim">
-        <h2>Halaman milik anggota A</h2>
-        <p>Yang dikerjakan di halaman ini:</p>
-        <ul>
-        <li>W1: hero, tiga wadai unggulan (figure + figcaption), alur cara pesan, testimoni berlabel "ilustrasi".</li>
-        <li>W2: tombol menu ponsel. Kodenya sudah ada di assets/js/main.js; baca, pahami, lalu sesuaikan.</li>
-        <li>Fitur tambahan W3 sampai W8 bila waktu tersisa.</li>
-        </ul>
+    <!-- W1: hero -->
+    <section class="hero container" aria-labelledby="judul-hero">
+      <div class="hero__teks">
+        <p class="label">Dapur Wadai Banua, Banjarmasin</p>
+        <h1 id="judul-hero">Wadai khas Banjar, dipesan langsung dari dapur UMKM lokal</h1>
+        <p>Bingka, amparan tatak, sari muka, dan puluhan wadai lain dibuat dari tepung beras, santan, dan gula merah. Pilih di katalog, lalu pesan lewat formulir.</p>
+        <p class="hero__aksi">
+          <a class="tombol" href="katalog.html">Lihat katalog wadai</a>
+          <a class="tombol tombol--garis" href="#cara-pesan">Cara memesan</a>
+        </p>
       </div>
-    </div>
+      <figure class="hero__gambar">
+        <img src="assets/img/logo.svg" width="1600" height="800" alt="Ilustrasi tiga wadai di atas daun: bingka, amparan tatak, dan sari muka, dengan tulisan 1001 Macam Dessert Kalimantan Selatan">
+      </figure>
+    </section>
+
+    <!-- W1: tiga wadai unggulan -->
+    <section class="bagian container" aria-labelledby="judul-unggulan">
+      <h2 id="judul-unggulan">Tiga wadai yang paling dicari</h2>
+      <ul class="kisi-wadai">
+        <li>
+          <figure class="kartu-wadai">
+            <div class="potongan potongan--bingka" role="img" aria-label="Ilustrasi bingka, kue berbentuk bunga berwarna kuning keemasan di atas daun"></div>
+            <figcaption>
+              <h3>Bingka</h3>
+              <p>Kue panggang dari telur dan santan, harum dan lembut. Cocok untuk oleh-oleh.</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="kartu-wadai">
+            <div class="potongan potongan--tatak" role="img" aria-label="Ilustrasi amparan tatak, kue kukus dua lapis berwarna krem dengan topping bulat kuning"></div>
+            <figcaption>
+              <h3>Amparan tatak</h3>
+              <p>Kue kukus dua lapis, bagian bawah dari tepung beras dan santan manis.</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="kartu-wadai">
+            <div class="potongan potongan--sari" role="img" aria-label="Ilustrasi sari muka, kue kukus berlapis hijau pandan di atas krem"></div>
+            <figcaption>
+              <h3>Sari muka</h3>
+              <p>Lapisan ketan putih di bawah, vla hijau pandan di atas.</p>
+            </figcaption>
+          </figure>
+        </li>
+      </ul>
+      <p><a href="katalog.html">Lihat semua wadai di katalog</a></p>
+    </section>
+
+    <!-- W1: alur cara pesan -->
+    <section class="bagian bagian--latar" id="cara-pesan" aria-labelledby="judul-cara">
+      <div class="container">
+        <h2 id="judul-cara">Cara memesan</h2>
+        <ol class="langkah">
+          <li><strong>Pilih wadai.</strong> Lihat harga dan ukuran di halaman katalog.</li>
+          <li><strong>Isi formulir.</strong> Tulis nama, nomor telepon, wadai, jumlah, dan tanggal ambil.</li>
+          <li><strong>Tunggu konfirmasi.</strong> Kami menghubungi untuk memastikan pesanan dan pembayaran.</li>
+          <li><strong>Ambil atau diantar.</strong> Wadai dibuat sehari sebelum tanggal ambil agar tetap segar.</li>
+        </ol>
+        <p><a class="tombol" href="kontak.html">Isi formulir pesanan</a></p>
+      </div>
+    </section>
+
+    <!-- W1: testimoni (ilustrasi) -->
+    <section class="bagian container" aria-labelledby="judul-testimoni">
+      <h2 id="judul-testimoni">Kata pelanggan</h2>
+      <p class="catatan-ilustrasi">Ilustrasi. Kutipan di bawah adalah contoh tulisan, bukan ulasan pelanggan sungguhan.</p>
+      <div class="kisi-kutipan">
+        <blockquote class="kutipan">
+          <p>Bingkanya tidak terlalu manis dan teksturnya lembut.</p>
+          <footer>Pelanggan contoh 1 (ilustrasi)</footer>
+        </blockquote>
+        <blockquote class="kutipan">
+          <p>Pesan sehari sebelumnya, hari berikutnya sudah siap diambil.</p>
+          <footer>Pelanggan contoh 2 (ilustrasi)</footer>
+        </blockquote>
+      </div>
+    </section>
   </main>
 
   <!-- K1: footer. K6: tautan ke dashboard admin -->
