@@ -158,3 +158,17 @@ h3,
 .catatan-tim ul {
   margin-bottom: 0;
 }
+
+/* Grafik batang SVG di Ringkasan */
+.grafik-batang {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.grafik-batang__isi { fill: var(--bs-primary); }
+
+.grafik-label {
+  fill: var(--bs-body-color);
+  font-size: 14px;
+}
