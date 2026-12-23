@@ -307,6 +307,134 @@ main:focus { outline: none; }
 .catatan-tim h2 { font-size: var(--ukuran-h3); }
 .catatan-tim ul { margin: 0; padding-left: var(--jarak-5); }
 
+/* ----- Beranda (A) ----- */
+.label {
+  margin-bottom: var(--jarak-2);
+  color: var(--warna-gula);
+  font-size: var(--ukuran-kecil);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hero {
+  display: grid;
+  gap: var(--jarak-6);
+  align-items: center;
+  padding-bottom: var(--jarak-7);
+}
+
+.hero__aksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--jarak-3);
+}
+
+.hero__gambar img {
+  border-radius: var(--radius-sedang);
+  box-shadow: var(--bayangan);
+}
+
+.bagian { padding-block: var(--jarak-6); }
+
+.bagian--latar {
+  background: var(--warna-kertas);
+  border-block: 1px solid var(--warna-garis);
+}
+
+.kisi-wadai,
+.kisi-kutipan {
+  display: grid;
+  gap: var(--jarak-5);
+  margin: 0 0 var(--jarak-5);
+  padding: 0;
+  list-style: none;
+}
+
+.kartu-wadai {
+  height: 100%;
+  background: var(--warna-kertas);
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--radius-sedang);
+  overflow: hidden;
+}
+
+.kartu-wadai figcaption { padding: var(--jarak-4) var(--jarak-5); }
+.kartu-wadai h3 { margin-bottom: var(--jarak-2); }
+.kartu-wadai p { margin: 0; }
+
+/* Potongan dari ilustrasi logo.svg. Ganti dengan foto asli bila sudah ada. */
+.potongan {
+  aspect-ratio: 4 / 3;
+  background-color: #1f4d3a;
+  background-image: url("../img/logo.svg");
+  background-repeat: no-repeat;
+  background-size: 300%;
+}
+
+.potongan--bingka { background-position: 81% 24%; }
+.potongan--tatak { background-position: 64% 94%; }
+.potongan--sari { background-position: 100% 94%; }
+
+.langkah {
+  display: grid;
+  gap: var(--jarak-4);
+  margin: 0 0 var(--jarak-5);
+  padding: 0;
+  list-style: none;
+  counter-reset: langkah;
+}
+
+.langkah li {
+  position: relative;
+  padding-left: 3.25rem;
+  counter-increment: langkah;
+}
+
+.langkah li::before {
+  content: counter(langkah);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--warna-pandan);
+  color: var(--warna-santan);
+  font-family: var(--font-judul);
+  font-weight: 700;
+}
+
+.catatan-ilustrasi {
+  color: var(--warna-teks-redup);
+  font-size: var(--ukuran-kecil);
+}
+
+.kutipan {
+  margin: 0;
+  padding: var(--jarak-4) var(--jarak-5);
+  border-left: 4px solid var(--warna-telur);
+  background: var(--warna-kertas);
+}
+
+.kutipan p { margin-bottom: var(--jarak-2); font-size: var(--ukuran-besar); }
+.kutipan footer { color: var(--warna-teks-redup); font-size: var(--ukuran-kecil); }
+
+/* ----- Beranda (A): tempel di dalam bagian "6. Breakpoint" ----- */
+@media (min-width: 48em) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .kisi-wadai { grid-template-columns: repeat(3, 1fr); }
+  .kisi-kutipan { grid-template-columns: repeat(2, 1fr); }
+  .langkah { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 70em) {
+  .hero { gap: var(--jarak-7); }
+  .langkah { grid-template-columns: repeat(4, 1fr); }
+}
+
 /* ---------- 6. Breakpoint (S9): 768px dan 1120px ---------- */
 @media (min-width: 48em) {
   .menu-tombol,
@@ -332,6 +460,9 @@ main:focus { outline: none; }
   main { padding-block: var(--jarak-8); }
   .header__isi { padding-block: var(--jarak-4); }
 }
+
+
+
 
 /* ---------- 7. Tempat fitur lanjutan (B) ---------- */
 /* K8: tombol perbesar ukuran huruf */
