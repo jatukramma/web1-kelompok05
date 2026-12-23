@@ -6,10 +6,10 @@ Tugas akhir kelompok Pemrograman Web 1 (TIF1303). Website statis dan dashboard a
 
 | Anggota | Nama | NIM | Peran |
 | --- | --- | --- | --- |
-| A | (isi) | (isi) | Ketua dan Integrator |
-| B | (isi) | (isi) | Penanggung jawab website statis |
-| C | (isi) | (isi) | Penanggung jawab dashboard data |
-| D | (isi) | (isi) | Penguji dan Dokumentasi |
+| A | Muhammad Fajeri Ramadhan | 2510010492 | Ketua dan Integrator |
+| B | Alfayet Romdoni | 2510010275 | Penanggung jawab website statis |
+| C | Amanda Casqia | 2510010398 | Penanggung jawab dashboard data |
+| D | Andika Ega Ferriandi | 2510010117 | Penguji dan Dokumentasi |
 
 ## Tautan
 
