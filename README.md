@@ -49,7 +49,7 @@ Dashboard memuat Bootstrap dari CDN, jadi perlu koneksi internet.
 | Bootstrap Icons 1.13.2 | https://icons.getbootstrap.com | MIT |
 | Font Nunito dan Playfair Display | Google Fonts | SIL OFL |
 | Logo dan banner (assets/img/logo.svg) | Disediakan kelompok (isi: pembuat dan alat yang dipakai) | (isi) |
-| Foto dan video | (isi: nama file, sumber, lisensi) | |
+| Foto dan video | `assets/img/dapur.webp` | Theo Crazzolara, https://unsplash.com/photos/aTGK0ptD5no | Unsplash License | |
 
 ## Catatan
 

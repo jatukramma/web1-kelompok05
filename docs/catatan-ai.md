@@ -5,5 +5,6 @@ Bahan untuk bagian "Penggunaan alat bantu AI" di laporan (bagian 7.2 dokumen tug
 | Tanggal | Anggota | Alat | Untuk bagian apa | Contoh pertanyaan | Yang diubah dari jawabannya |
 | --- | --- | --- | --- | --- | --- |
 | (isi) | A | Claude | Kerangka bersama: header, navbar, sidebar, style.css, admin.css | Minta kerangka proyek bersama | (tulis apa yang diubah dan dipelajari) |
+| 24-12-2026 | B | Claude | Isi halaman Tentang dan konversi foto ke WebP | Kode konten apa yang perlu diganti di tentang.html? | Catatan tim saya ganti dengan konten dari Claude, indentasinya saya rapikan. Foto saya ambil dari Unsplash, ukurannya diperkecil dan diubah ke WebP oleh Claude. |
 
 Aturan: kode yang di-commit harus bisa dijelaskan sendiri oleh anggota yang meng-commit-nya, dan penjelasan di video disampaikan oleh penulis kodenya.
