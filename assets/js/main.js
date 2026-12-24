@@ -41,10 +41,49 @@ function aturMenuPonsel() {
 
 /* ---------- Interaksi per halaman ---------- */
 // B: tab di tentang.html (W9b)
+function aturTab() {
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  if (tabs.length === 0) return;
+
+  function pilihTab(tabAktif) {
+    tabs.forEach((tab) => {
+      const aktif = tab === tabAktif;
+      const panel = document.getElementById(tab.getAttribute('aria-controls'));
+
+      tab.setAttribute('aria-selected', String(aktif));
+      tab.tabIndex = aktif ? 0 : -1;
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tab.id);
+      panel.hidden = !aktif;
+    });
+  }
+
+  tabs.forEach((tab, urutan) => {
+    tab.addEventListener('click', () => pilihTab(tab));
+
+    tab.addEventListener('keydown', (event) => {
+      let tujuan;
+      if (event.key === 'ArrowRight') tujuan = (urutan + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') tujuan = (urutan - 1 + tabs.length) % tabs.length;
+      else return;
+
+      event.preventDefault();
+      tabs[tujuan].focus();
+      pilihTab(tabs[tujuan]);
+    });
+  });
+
+  pilihTab(tabs[0]);
+}
 // D: filter dan pencarian di katalog.html (W15, W18)
 // C: validasi formulir di kontak.html (W26)
 
 /* ---------- Mulai ---------- */
 document.addEventListener('DOMContentLoaded', () => {
   aturMenuPonsel();
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  aturMenuPonsel();
+  aturTab();
 });
