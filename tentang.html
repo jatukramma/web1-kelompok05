@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,10 +9,12 @@
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
+
 <body>
   <!-- K7: tautan lewati ke konten utama -->
   <a class="lewati" href="#konten">Lewati ke konten utama</a>
@@ -35,18 +38,46 @@
     </div>
   </header>
 
-  <!-- ===== Isi halaman: milik B. Hapus catatan-tim setelah halaman dikerjakan ===== -->
+  <!-- ===== Isi halaman Tentang ===== -->
   <main id="konten" tabindex="-1">
     <div class="container">
       <h1>Tentang</h1>
-      <div class="catatan-tim">
-        <h2>Halaman milik anggota B</h2>
-        <p>Yang dikerjakan di halaman ini:</p>
+      <p>Dapur Wadai Banua adalah usaha fiktif yang membuat wadai khas Banjar untuk keluarga, mahasiswa, dan wisatawan.
+      </p>
+
+      <section id="cerita" class="bagian">
+        <h2>Cerita</h2>
+        <p>Usaha ini berawal dari dapur rumah yang membuat bingka untuk tetangga. Pesanan bertambah, lalu menunya meluas
+          ke wadai kukus dan goreng.</p>
+        <figure>
+          <img src="assets/img/dapur.webp" alt="Adonan cokelat dituang ke cetakan kue di meja bertabur tepung" width="800" height="530">
+          <figcaption>Menyiapkan adonan di dapur.</figcaption>
+        </figure>
+      </section>
+
+      <section id="nilai" class="bagian">
+        <h2>Nilai</h2>
         <ul>
-        <li>W9: cerita usaha fiktif, nilai usaha, proses pembuatan, foto beralt deskriptif.</li>
-        <li>W9b: tab "Cerita, Nilai, Proses" dengan addEventListener dan aria-selected (S10).</li>
+          <li>Bahan segar dibeli sesuai pesanan.</li>
+          <li>Resep tradisional dijaga.</li>
+          <li>Pesanan diantar tepat waktu.</li>
         </ul>
-      </div>
+      </section>
+
+      <section id="proses" class="bagian">
+        <h2>Proses</h2>
+        <ol>
+          <li>Memilih bahan.</li>
+          <li>Membuat adonan.</li>
+          <li>Mengukus atau memanggang.</li>
+          <li>Mengemas dan mengantar.</li>
+        </ol>
+      </section>
+
+      <section class="bagian">
+        <h2>Tradisi wadai Banjar</h2>
+        <p>Wadai sering hadir di acara keluarga dan banyak dijual di pasar wadai saat Ramadan.</p>
+      </section>
     </div>
   </main>
 
@@ -55,7 +86,8 @@
     <div class="footer__isi container">
       <section>
         <h2>Dapur Wadai Banua</h2>
-        <p>Wadai khas Banjar yang dibuat dengan cara tradisional. Seluruh data di situs ini fiktif untuk tugas kuliah.</p>
+        <p>Wadai khas Banjar yang dibuat dengan cara tradisional. Seluruh data di situs ini fiktif untuk tugas kuliah.
+        </p>
       </section>
       <nav aria-label="Tautan footer">
         <h2>Jelajahi</h2>
@@ -80,4 +112,5 @@
     </div>
   </footer>
 </body>
+
 </html>
