@@ -435,6 +435,39 @@ main:focus { outline: none; }
   .langkah { grid-template-columns: repeat(4, 1fr); }
 }
 
+/* B: tab di halaman Tentang (W9b) */
+.tab {
+  display: none;
+}
+
+.js .tab {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--jarak-2);
+  border-bottom: 2px solid var(--warna-garis);
+}
+
+.tab button {
+  min-height: 44px;
+  padding: var(--jarak-3) var(--jarak-5);
+  border: 0;
+  border-bottom: 4px solid transparent;
+  background: transparent;
+  color: var(--warna-teks);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tab button:hover {
+  background: var(--warna-garis);
+}
+
+.tab button[aria-selected="true"] {
+  border-bottom-color: var(--warna-pandan);
+  color: var(--warna-pandan-tua);
+}
+
 /* ---------- 6. Breakpoint (S9): 768px dan 1120px ---------- */
 @media (min-width: 48em) {
   .menu-tombol,
