@@ -468,6 +468,24 @@ main:focus { outline: none; }
   color: var(--warna-pandan-tua);
 }
 
+/* B: foto di halaman Tentang */
+#cerita figure {
+  max-width: 40rem;
+  margin: var(--jarak-5) 0;
+}
+
+#cerita img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-kecil);
+}
+
+#cerita figcaption {
+  margin-top: var(--jarak-2);
+  color: var(--warna-teks-redup);
+}
+
 /* ---------- 6. Breakpoint (S9): 768px dan 1120px ---------- */
 @media (min-width: 48em) {
   .menu-tombol,
@@ -493,8 +511,6 @@ main:focus { outline: none; }
   main { padding-block: var(--jarak-8); }
   .header__isi { padding-block: var(--jarak-4); }
 }
-
-
 
 
 /* ---------- 7. Tempat fitur lanjutan (B) ---------- */
