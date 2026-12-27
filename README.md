@@ -54,4 +54,4 @@ Dashboard memuat Bootstrap dari CDN, jadi perlu koneksi internet.
 ## Catatan
 
 - Panduan gaya: `DESIGN.md`. Logbook: `docs/logbook.md`. Catatan penggunaan AI: `docs/catatan-ai.md`.
-- Panduan kerja tim: `docs/panduan-tim.md`.
+
