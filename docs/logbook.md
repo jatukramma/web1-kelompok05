@@ -2,7 +2,7 @@
 
 Isi minimal satu entri per minggu. Salin blok di bawah untuk minggu berikutnya.
 
-## Minggu ke-1 (tanggal)
+## Minggu ke-1 (21–27 Desember 2026)
 
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
