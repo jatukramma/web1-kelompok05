@@ -494,7 +494,30 @@ main:focus { outline: none; }
   .header__isi { padding-block: var(--jarak-4); }
 }
 
+/* Tabel harga di katalog (D) */
+table {
+  width: 100%;
+  max-width: 32rem;
+  border-collapse: collapse;
+  background: var(--warna-kertas);
+}
 
+caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--warna-garis);
+  text-align: left;
+}
+
+thead th {
+  background: var(--warna-pandan);
+  color: var(--warna-santan);
+}
 
 
 /* ---------- 7. Tempat fitur lanjutan (B) ---------- */
