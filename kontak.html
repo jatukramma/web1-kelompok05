@@ -39,14 +39,18 @@
   <main id="konten" tabindex="-1">
     <div class="container">
       <h1>Kontak</h1>
-      <div class="catatan-tim">
-        <h2>Halaman milik anggota C</h2>
-        <p>Yang dikerjakan di halaman ini:</p>
-        <ul>
-        <li>W25: formulir dengan label, tipe input tepat, dan required.</li>
-        <li>W26: validasi JavaScript dengan pesan galat di halaman.</li>
-        </ul>
-      </div>
+<p>Isi formulir untuk memesan wadai. Ini simulasi: tidak ada data yang dikirim.</p>
+<form class="formulir" id="form-kontak">
+<div class="isian"><label for="nama">Nama</label><input id="nama" name="nama" type="text" aria-describedby="nama-galat" required autocomplete="name"><p class="galat" id="nama-galat"></p></div>
+<div class="isian"><label for="email">Email</label><input id="email" name="email" type="email" aria-describedby="email-galat" required autocomplete="email"><p class="galat" id="email-galat"></p></div>
+<div class="isian"><label for="telepon">Nomor telepon (contoh 081200000000)</label><input id="telepon" name="telepon" type="tel" aria-describedby="telepon-galat" required autocomplete="tel"><p class="galat" id="telepon-galat"></p></div>
+<div class="isian"><label for="tanggal">Tanggal ambil</label><input id="tanggal" name="tanggal" type="date" aria-describedby="tanggal-galat" required ><p class="galat" id="tanggal-galat"></p></div>
+<div class="isian"><label for="wadai">Pilihan wadai</label><select id="wadai" name="wadai" aria-describedby="wadai-galat" required><option value="">Pilih wadai</option><option>Bingka kentang</option><option>Bingka barandam</option><option>Amparan tatak pisang</option><option>Sari muka</option><option>Kararaban</option><option>Putri selat</option><option>Kakoleh</option><option>Hintalu karuang</option><option>Wadai cincin</option><option>Gagatas</option><option>Apam Barabai</option><option>Lamang</option></select><p class="galat" id="wadai-galat"></p></div>
+<div class="isian"><label for="jumlah">Jumlah</label><input id="jumlah" name="jumlah" type="number" aria-describedby="jumlah-galat" required min="1" max="100" step="1" value="1"><p class="galat" id="jumlah-galat"></p></div>
+<div class="isian"><label for="catatan">Catatan (opsional)</label><textarea id="catatan" name="catatan" rows="3"></textarea></div>
+<button class="tombol" type="submit">Kirim pesanan</button>
+<p id="hasil-kontak" role="status"></p>
+</form>
     </div>
   </main>
 
