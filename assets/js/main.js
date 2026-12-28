@@ -77,13 +77,42 @@ function aturTab() {
 }
 // D: filter dan pencarian di katalog.html (W15, W18)
 // C: validasi formulir di kontak.html (W26)
+function aturFormKontak() {
+  const form = document.querySelector('#form-kontak');
+  if (!form) return;
+  form.noValidate = true; // pesan galat buatan sendiri; atribut required tetap ada
+  const d = new Date();
+  const hariIni = new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  form.elements.tanggal.min = hariIni;
+  const aturan = {
+    nama: (v) => v.length >= 3 ? '' : 'Isi nama minimal 3 huruf.',
+    email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Isi email yang benar, contoh nama@contoh.com.',
+    telepon: (v) => /^(\+62|0)8\d{7,11}$/.test(v.replace(/[\s-]/g, '')) ? '' : 'Isi nomor HP, diawali 08 atau +628.',
+    tanggal: (v) => !v ? 'Pilih tanggal ambil.' : v < hariIni ? 'Tanggal ambil tidak boleh sudah lewat.' : '',
+    wadai: (v) => v ? '' : 'Pilih salah satu wadai.',
+    jumlah: (v) => Number.isInteger(Number(v)) && v >= 1 && v <= 100 ? '' : 'Jumlah harus 1 sampai 100.',
+  };
+  function periksa(nama) {
+    const input = form.elements[nama];
+    const pesan = aturan[nama](input.value.trim());
+    input.setAttribute('aria-invalid', String(Boolean(pesan)));
+    document.querySelector(`#${nama}-galat`).textContent = pesan;
+    return !pesan;
+  }
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const salah = Object.keys(aturan).filter((nama) => !periksa(nama));
+    const hasil = document.querySelector('#hasil-kontak');
+    hasil.textContent = '';
+    if (salah.length) return form.elements[salah[0]].focus();
+    hasil.textContent = `Terima kasih, ${form.elements.nama.value.trim()}. Pesanan tercatat (simulasi, tidak ada data terkirim).`;
+    form.reset();
+  });
+}
 
 /* ---------- Mulai ---------- */
 document.addEventListener('DOMContentLoaded', () => {
   aturMenuPonsel();
-});
-
-document.addEventListener('DOMContentLoaded', () => {
-  aturMenuPonsel();
   aturTab();
+  aturFormKontak();
 });

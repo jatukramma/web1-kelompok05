@@ -516,3 +516,11 @@ main:focus { outline: none; }
 /* ---------- 7. Tempat fitur lanjutan (B) ---------- */
 /* K8: tombol perbesar ukuran huruf */
 /* K9: gaya cetak (@media print) */
+
+/* ---------- Formulir Kontak (C) ---------- */
+.formulir { max-width: 34rem; }
+.isian { margin-bottom: var(--jarak-3); }
+.isian label { display: block; font-weight: 700; }
+.isian input, .isian select, .isian textarea { width: 100%; min-height: 44px; padding: var(--jarak-2) var(--jarak-3); border: 1px solid var(--warna-teks-redup); border-radius: var(--radius-kecil); background: var(--warna-kertas); }
+.isian [aria-invalid="true"] { border: 2px solid var(--warna-galat); }
+.galat { margin: 0; color: var(--warna-galat); font-weight: 600; }
