@@ -39,15 +39,110 @@
   <main id="konten" tabindex="-1">
     <div class="container">
       <h1>Katalog</h1>
-      <div class="catatan-tim">
-        <h2>Halaman milik anggota D</h2>
-        <p>Yang dikerjakan di halaman ini:</p>
-        <ul>
-        <li>W15: kartu 12 wadai dengan filter kategori, minimal 6 gambar bermakna.</li>
-        <li>W16: video dengan controls dan takarir .vtt di assets/media/.</li>
-        <li>W17: tabel harga dengan caption, thead, dan scope.</li>
-        </ul>
-      </div>
+        <ul class="kisi-wadai">
+          <li data-kategori="panggang">
+            <article class="kartu-wadai">
+              <img src="assets/img/bingka-kentang.webp" width="749" height="562" alt="Bingka kentang berbentuk bunga, kuning dengan bagian atas kecokelatan">
+              <h3>Bingka kentang</h3>
+              <p>Panggang, Rp35.000/loyang</p>
+            </article>
+          </li>
+          <li data-kategori="rendaman">
+            <article class="kartu-wadai">
+               <img src="assets/img/bingka-barandam.webp" width="340" height="255" alt="Tiga bingka barandam dalam kuah kuning">
+              <h3>Bingka barandam</h3>
+              <p>Rendaman gula, Rp25.000/porsi</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+               <img src="assets/img/amparan-tatak-pisang.webp" width="388" height="291" alt="Potongan amparan tatak putih dengan lapisan pisang kuning">
+              <h3>Amparan tatak pisang</h3>
+              <p>Kukus, Rp30.000/loyang</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+               <img src="assets/img/sari-muka.webp" width="475" height="356" alt="Potongan sari muka, lapisan cokelat di atas lapisan putih">
+              <h3>Sari muka (sari india)</h3>
+              <p>Kukus, Rp30.000/loyang</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+              <img src="assets/img/kararaban.webp" width="338" height="254" alt="Potongan kararaban berwarna krem dengan bagian atas cokelat kehitaman">
+              <h3>Kararaban</h3>
+              <p>Kukus, Rp28.000/loyang</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+               <img src="assets/img/putri-selat.webp" width="564" height="423" alt="Potongan putri selat tiga lapis: ketan, gula merah, dan santan putih">
+              <h3>Putri selat</h3>
+              <p>Kukus, Rp30.000/loyang</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+              <h3>Kakoleh</h3>
+              <p>Kukus, Rp15.000/porsi</p>
+            </article>
+          </li>
+          <li data-kategori="berkuah">
+            <article class="kartu-wadai">
+              <h3>Hintalu karuang</h3>
+              <p>Berkuah, Rp12.000/porsi</p>
+            </article>
+          </li>
+          <li data-kategori="goreng">
+            <article class="kartu-wadai">
+              <h3>Wadai cincin</h3>
+              <p>Goreng, Rp15.000/10 buah</p>
+            </article>
+          </li>
+          <li data-kategori="goreng">
+            <article class="kartu-wadai">
+              <h3>Gagatas</h3>
+              <p>Goreng, Rp15.000/10 buah</p>
+            </article>
+          </li>
+          <li data-kategori="kukus">
+            <article class="kartu-wadai">
+              <h3>Apam Barabai</h3>
+              <p>Kukus, Rp20.000/10 buah</p>
+            </article>
+          </li>
+          <li data-kategori="bakar">
+            <article class="kartu-wadai">
+              <h3>Lamang</h3>
+              <p>Bakar, Rp35.000/batang</p>
+            </article>
+          </li>
+               </ul>
+
+        <section class="bagian" aria-labelledby="judul-harga">
+          <h2 id="judul-harga">Tabel harga</h2>
+          <table>
+            <caption>Harga ilustrasi wadai</caption>
+            <thead>
+              <tr><th scope="col">Wadai</th><th scope="col">Harga</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Bingka kentang</th><td>Rp35.000/loyang</td></tr>
+              <tr><th scope="row">Bingka barandam</th><td>Rp25.000/porsi</td></tr>
+              <tr><th scope="row">Amparan tatak pisang</th><td>Rp30.000/loyang</td></tr>
+              <tr><th scope="row">Sari muka (sari india)</th><td>Rp30.000/loyang</td></tr>
+              <tr><th scope="row">Kararaban</th><td>Rp28.000/loyang</td></tr>
+              <tr><th scope="row">Putri selat</th><td>Rp30.000/loyang</td></tr>
+              <tr><th scope="row">Kakoleh</th><td>Rp15.000/porsi</td></tr>
+              <tr><th scope="row">Hintalu karuang</th><td>Rp12.000/porsi</td></tr>
+              <tr><th scope="row">Wadai cincin</th><td>Rp15.000/10 buah</td></tr>
+              <tr><th scope="row">Gagatas</th><td>Rp15.000/10 buah</td></tr>
+              <tr><th scope="row">Apam Barabai</th><td>Rp20.000/10 buah</td></tr>
+              <tr><th scope="row">Lamang</th><td>Rp35.000/batang</td></tr>
+            </tbody>
+          </table>
+        </section>
     </div>
   </main>
 
