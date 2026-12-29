@@ -13,8 +13,8 @@ Tugas akhir kelompok Pemrograman Web 1 (TIF1303). Website statis dan dashboard a
 
 ## Tautan
 
-- Situs: (https://github.com/jatukramma/web1-kelompok05)
-- Dashboard: (https://github.com/jatukramma/web1-kelompok05/tree/main/admin)
+- Situs: (https://jatukramma.github.io/web1-kelompok05/)
+- Dashboard: (https://jatukramma.github.io/web1-kelompok05/admin/)
 - Video presentasi: (isi sebelum batas M3)
 
 ## Peta halaman
