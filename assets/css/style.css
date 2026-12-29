@@ -524,3 +524,27 @@ main:focus { outline: none; }
 .isian input, .isian select, .isian textarea { width: 100%; min-height: 44px; padding: var(--jarak-2) var(--jarak-3); border: 1px solid var(--warna-teks-redup); border-radius: var(--radius-kecil); background: var(--warna-kertas); }
 .isian [aria-invalid="true"] { border: 2px solid var(--warna-galat); }
 .galat { margin: 0; color: var(--warna-galat); font-weight: 600; }
+/* Tabel harga di katalog (D) */
+table {
+  width: 100%;
+  max-width: 32rem;
+  border-collapse: collapse;
+  background: var(--warna-kertas);
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--warna-garis);
+  text-align: left;
+}
+
+thead th {
+  background: var(--warna-pandan);
+  color: var(--warna-santan);
+}
