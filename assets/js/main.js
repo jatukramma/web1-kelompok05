@@ -76,6 +76,61 @@ function aturTab() {
   pilihTab(tabs[0]);
 }
 // D: filter dan pencarian di katalog.html (W15, W18)
+function aturKatalog() {
+  const cari = document.querySelector('#cari-wadai');
+  const filter = document.querySelector('#filter-kategori');
+  if (!cari || !filter) return;
+
+  const kartu = document.querySelectorAll('.kisi-wadai > li');
+  const info = document.querySelector('#info-katalog');
+
+  function tampilkan() {
+    const kata = cari.value.trim().toLowerCase();
+    let jumlah = 0;
+
+    kartu.forEach((li) => {
+      const nama = li.querySelector('h3').textContent.toLowerCase();
+      const cocok = nama.includes(kata) &&
+        (!filter.value || li.dataset.kategori === filter.value);
+      li.style.display = cocok ? '' : 'none';
+      if (cocok) jumlah++;
+    });
+
+    info.textContent = jumlah
+      ? `${jumlah} wadai ditampilkan.`
+      : 'Wadai tidak ditemukan. Coba kata atau kategori lain.';
+  }
+
+  cari.addEventListener('input', tampilkan);
+  filter.addEventListener('change', tampilkan);
+  tampilkan();
+}
+function aturDetail() {
+  const dialog = document.querySelector('#dialog-wadai');
+  if (!dialog) return;
+  const gambar = dialog.querySelector('#dialog-gambar');
+
+  document.querySelectorAll('.kartu-wadai').forEach((kartu) => {
+    const tombol = document.createElement('button');
+    tombol.type = 'button';
+    tombol.textContent = 'Lihat detail';
+    kartu.append(tombol);
+
+    tombol.addEventListener('click', () => {
+      const foto = kartu.querySelector('img');
+      dialog.querySelector('#dialog-nama').textContent = kartu.querySelector('h3').textContent;
+      dialog.querySelector('#dialog-info').textContent = kartu.querySelector('p').textContent;
+
+      // Sebagian kartu belum punya gambar
+      gambar.hidden = !foto;
+      if (foto) {
+        gambar.src = foto.src;
+        gambar.alt = foto.alt;
+      }
+      dialog.showModal();
+    });
+  });
+}
 // C: validasi formulir di kontak.html (W26)
 function aturFormKontak() {
   const form = document.querySelector('#form-kontak');

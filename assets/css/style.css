@@ -524,6 +524,7 @@ main:focus { outline: none; }
 .isian input, .isian select, .isian textarea { width: 100%; min-height: 44px; padding: var(--jarak-2) var(--jarak-3); border: 1px solid var(--warna-teks-redup); border-radius: var(--radius-kecil); background: var(--warna-kertas); }
 .isian [aria-invalid="true"] { border: 2px solid var(--warna-galat); }
 .galat { margin: 0; color: var(--warna-galat); font-weight: 600; }
+
 /* Tabel harga di katalog (D) */
 table {
   width: 100%;

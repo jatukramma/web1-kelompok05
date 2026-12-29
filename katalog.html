@@ -36,9 +36,26 @@
   </header>
 
   <!-- ===== Isi halaman: milik D. Hapus catatan-tim setelah halaman dikerjakan ===== -->
+
   <main id="konten" tabindex="-1">
     <div class="container">
       <h1>Katalog</h1>
+      <div class="alat-katalog">
+  <label for="cari-wadai">Cari wadai</label>
+  <input type="search" id="cari-wadai" autocomplete="off">
+
+  <label for="filter-kategori">Kategori</label>
+  <select id="filter-kategori">
+    <option value="">Semua</option>
+    <option value="panggang">Panggang</option>
+    <option value="rendaman">Rendaman</option>
+    <option value="kukus">Kukus</option>
+    <option value="berkuah">Berkuah</option>
+    <option value="goreng">Goreng</option>
+    <option value="bakar">Bakar</option>
+  </select>
+</div>
+<p id="info-katalog" role="status"></p>
         <ul class="kisi-wadai">
           <li data-kategori="panggang">
             <article class="kartu-wadai">
@@ -143,6 +160,14 @@
             </tbody>
           </table>
         </section>
+  <dialog id="dialog-wadai" aria-labelledby="dialog-nama">
+  <h2 id="dialog-nama"></h2>
+  <img id="dialog-gambar" alt="">
+  <p id="dialog-info"></p>
+  <form method="dialog">
+    <button type="submit">Tutup</button>
+  </form>
+</dialog>
     </div>
   </main>
 
