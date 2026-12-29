@@ -1,14 +1,23 @@
 # Logbook kelompok
 
-Isi minimal satu entri per minggu. Salin blok di bawah untuk minggu berikutnya.
-
-## Minggu ke-1 (21–27 Desember 2026)
+## Minggu ke-1 (17–23 Desember 2026)
 
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
-| A | | | |
+| A | membuat kerangka program (website dan dashboard | bingung menentukan kerangka dan warna | membuat halaman beranda(web) dan ringkasan(dashboard) |
 | B | Halaman Tentang (isi, foto, tab), rekap di halaman Laporan, gaya foto | Konflik di catatan-ai.md saat merge | Mode gelap, cek responsif halaman website |
 | C | | | |
 | D | | | |
 
-Keputusan tim minggu ini:
+Keputusan tim minggu ini: membuat modul untuk menentukan warna program, pembagian tugas pembuatan website dan dashboard
+
+## Minggu ke-2 (24–30 Desember 2026)
+
+| Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
+| --- | --- | --- | --- |
+| A | membuat halaman beranda(web) dan ringkasan(dashboard) | habis limit AI | - |
+| B | Halaman Tentang (isi, foto, tab), rekap di halaman Laporan, gaya foto | Konflik di catatan-ai.md saat merge | Mode gelap, cek responsif halaman website |
+| C | | | |
+| D | | | |
+
+Keputusan tim minggu ini: membagi tigas untuk membuat laporan dan pembagian tugas untuk penjelasan 
