@@ -89,19 +89,67 @@
       </div>
 
       <!-- ===== Isi halaman: milik D. Hapus catatan-tim setelah halaman dikerjakan ===== -->
-      <main id="konten" class="col-lg-9 col-xl-10 px-md-4 py-4" tabindex="-1">
+       <main id="konten" class="col-lg-9 col-xl-10 px-md-4 py-4" tabindex="-1">
         <h1 class="h2 mb-4">Pengaturan</h1>
-        <div class="catatan-tim">
-          <h2 class="h5">Halaman milik anggota D</h2>
-          <p>Yang dikerjakan di halaman ini:</p>
-          <ul>
-          <li>D30: kartu profil admin, formulir pengaturan usaha dengan validasi, alert saat isian salah, toast saat tersimpan, dan list group aktivitas terakhir.</li>
-          </ul>
+        <div class="row g-4">
+          <div class="col-xl-4">
+            <div class="card mb-4">
+              <div class="card-body text-center">
+                <i class="bi bi-person-circle display-3 text-primary" aria-hidden="true"></i>
+                <h2 class="h5 mt-2">Admin</h2>
+                <p class="text-body-secondary mb-0">Pengelola Dapur Wadai Banua</p>
+              </div>
+            </div>
+            <h2 class="h5">Aktivitas terakhir</h2>
+            <ul class="list-group" id="daftarAktivitas">
+              <li class="list-group-item">Status pesanan diperbarui</li>
+              <li class="list-group-item">Laporan dilihat</li>
+              <li class="list-group-item">Admin masuk ke dashboard</li>
+            </ul>
+          </div>
+
+          <div class="col-xl-8">
+            <h2 class="h5">Pengaturan usaha</h2>
+            <div class="alert alert-danger" id="alertGalat" role="alert" hidden>
+              Periksa kembali isian yang ditandai merah.
+            </div>
+            <form id="formUsaha" novalidate>
+              <div class="mb-3">
+                <label for="namaUsaha" class="form-label">Nama usaha</label>
+                <input type="text" class="form-control" id="namaUsaha" value="Dapur Wadai Banua" required>
+                <div class="invalid-feedback">Isi nama usaha.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Isi email yang benar, contoh: nama@email.com.</div>
+              </div>
+              <div class="mb-3">
+                <label for="telepon" class="form-label">Nomor WhatsApp</label>
+                <input type="tel" class="form-control" id="telepon" pattern="08[0-9]{8,11}" required>
+                <div class="invalid-feedback">Diawali 08, berisi 10 sampai 13 angka.</div>
+              </div>
+              <div class="mb-3">
+                <label for="alamat" class="form-label">Alamat</label>
+                <textarea class="form-control" id="alamat" rows="3" required></textarea>
+                <div class="invalid-feedback">Isi alamat usaha.</div>
+              </div>
+              <button type="submit" class="btn btn-primary">Simpan pengaturan</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+          <div class="toast text-bg-success" id="toastSimpan" role="status" aria-live="polite">
+            <div class="toast-body">Pengaturan tersimpan.</div>
+          </div>
         </div>
       </main>
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="js/data.js"></script>
+<script src="js/pengaturan.js"></script>
 </body>
 </html>
