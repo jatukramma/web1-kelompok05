@@ -64,6 +64,8 @@ function isiStok() {
   peringatan.textContent = 'Stok menipis: ' + menipis.join(', ');
 }
 
+document.querySelector('.navbar .badge').textContent =
+  DAFTAR_PESANAN.filter((pesanan) => pesanan.status === 'Menunggu').length;
 isiStok();
 isiRekapProduk();
 isiRekapStatus();
