@@ -5,7 +5,7 @@
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
 | A | membuat kerangka program (website dan dashboard | bingung menentukan kerangka dan warna | membuat halaman beranda(web) dan ringkasan(dashboard) |
-| B | Halaman Tentang (isi, foto, tab), rekap di halaman Laporan, gaya foto | Konflik di catatan-ai.md saat merge | Mode gelap, cek responsif halaman website |
+| B | Mempelajari dokumen tugas, memeriksa modul dan kerangka, membagikan daftar perbaikan ke grup | Belum paham alur pengerjaan dan Git | Mengisi halaman Tentang dan Laporan |
 | C | | | |
 | D | | | |
 
@@ -16,7 +16,7 @@ Keputusan tim minggu ini: membuat modul untuk menentukan warna program, pembagia
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
 | A | membuat halaman beranda(web) dan ringkasan(dashboard) | habis limit AI | - |
-| B | Halaman Tentang (isi, foto, tab), rekap di halaman Laporan, gaya foto | Konflik di catatan-ai.md saat merge | Mode gelap, cek responsif halaman website |
+| B | Halaman Tentang (isi, foto, tab, gaya), Laporan (rekap dan stok), cek PR Pesanan, draf laporan | Konflik Git dan catatan-ai.md sempat terhapus | Latihan video dan melengkapi laporan |
 | C | | | |
 | D | | | |
 
