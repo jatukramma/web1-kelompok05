@@ -131,6 +131,7 @@ function aturDetail() {
     });
   });
 }
+
 // C: validasi formulir di kontak.html (W26)
 function aturFormKontak() {
   const form = document.querySelector('#form-kontak');
@@ -170,4 +171,6 @@ document.addEventListener('DOMContentLoaded', () => {
   aturMenuPonsel();
   aturTab();
   aturFormKontak();
+  aturKatalog();
+  aturDetail();
 });
