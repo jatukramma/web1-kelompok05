@@ -372,9 +372,11 @@ main:focus { outline: none; }
   background-size: 300%;
 }
 
-.potongan--bingka { background-position: 81% 24%; }
-.potongan--tatak { background-position: 64% 94%; }
-.potongan--sari { background-position: 100% 94%; }
+.kartu-wadai img{
+   width: 100%;
+   aspect-ration: 4 / 3;
+   object-fit: cover;
+}
 
 .langkah {
   display: grid;
