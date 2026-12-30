@@ -15,7 +15,7 @@ Keputusan tim minggu ini: membuat modul untuk menentukan warna program, pembagia
 
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
-| A | membuat halaman beranda(web) dan ringkasan(dashboard) | habis limit AI | - |
+| A | membuat halaman beranda(web) dan ringkasan(dashboard) | habis limit AI | membuat laporan, membuat vidio penjelasan, dan melengkapi tugas lain nya |
 | B | Halaman Tentang (isi, foto, tab, gaya), Laporan (rekap dan stok), cek PR Pesanan, draf laporan | Konflik Git dan catatan-ai.md sempat terhapus | Latihan video dan melengkapi laporan |
 | C | Halaman Kontak (formulir dan validasi) dan Pesanan (tabel, filter, modal) dengan bantuan AI, membuat Pull Request | Belum terbiasa dengan Git dan sempat konflik di catatan-ai.md | 
 | D | Katalog (12 kartu, gambar, tabel harga, filter, detail wadai) dan halaman Pengaturan | Gambar sempat belum terunggah dan konflik Git saat merge | Video dan takarir, pengujian, latihan video |
