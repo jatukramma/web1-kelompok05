@@ -11,5 +11,8 @@ Bahan untuk bagian "Penggunaan alat bantu AI" di laporan (bagian 7.2 dokumen tug
 | 25-12-2026 | B | Claude | Rekap di halaman Laporan | Apa langkah berikutnya untuk bagian saya setelah halaman Tentang? | Tabel dan laporan.js dari Claude, saya tempel ke laporan.html dan file baru. |
 | 27-12-2026 | B | Claude | Gaya foto di halaman Tentang | Apa pekerjaan berikutnya yang sesuai tugas saya sebagai anggota B? | CSS dari Claude, saya tempel ke style.css di atas breakpoint. |
 | 29-12-2026 | B | Claude | Tabel stok bahan di halaman Laporan | Setelah uji responsif aman, apa pekerjaan saya selanjutnya? | Tabel dan kode stok dari Claude, saya tempel ke laporan.html dan laporan.js. |
+| 29-12-2026 | D | Claude | 12 kartu wadai di Katalog (HTML) | Bisakah kamu menambahkan langsungs kartu sesuai modul? | Kode kartu dari Claude, saya tempel ke katalog.html. |
+| 29-12-2026 | D | Claude | Gambar Katalog: konversi foto ke WebP, ilustrasi, tag img dan alt | Ini fotonya, bagaimana menambahkannya di katalog? | Saya pilih fotonya, salin hasilnya ke assets/img, dan tempel tag img ke kartu. |
+| 30-12-2026 | D | Claude | Tabel harga di Katalog (HTML dan CSS) | Bagaimana cara mengerjakan W17? | Kode dari Claude, saya tempel ke katalog.html dan style.css. |
 
 Aturan: kode yang di-commit harus bisa dijelaskan sendiri oleh anggota yang meng-commit-nya, dan penjelasan di video disampaikan oleh penulis kodenya.
